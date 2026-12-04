@@ -67,6 +67,36 @@ int main(){
             Directorio(&directorio,&ext_blq_inodos);
             continue;
             }
+		 else if (strcmp(orden,"info")==0) {
+			 LeeSuperBloque(/**/);
+			 continue;
+		 }
+		 else if (strcmp(orden,"bytemaps")==0) {
+			 Printbytemaps(/**/);
+			 continue;
+		 }
+		 else if (strcmp(orden,"rename")==0) {
+			 Renombrar(/**/);
+			 continue;
+		 }
+		 else if (strcmp(orden,"imprimir")==0){
+			 Imprimir(/**/);
+			 continue;
+		 }
+		 else if (strcmp(orden,"remove")==0){
+			 Borrar(/**/);
+			 continue;
+		 }
+		 else if (strcmp(orden,"copy")==0){
+			 Copiar(/**/);
+			 continue;
+		 }
+		 else if (strcmp(orden,"salir")==0){
+			 //TERMINAR SESION
+		 }
+		 else {
+			 //MOSTRAR MENSAJE: ERROR: Comando desconocido [bytemaps,copy,dir,info,imprimir,rename,remove,salir]
+		 }
 			
          // Escritura de metadatos en comandos rename, remove, copy     
          Grabarinodosydirectorio(&directorio,&ext_blq_inodos,fent);
